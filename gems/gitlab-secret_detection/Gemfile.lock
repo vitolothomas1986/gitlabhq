@@ -47,12 +47,12 @@ GEM
       rubocop-performance (~> 1.15)
       rubocop-rails (~> 2.17)
       rubocop-rspec (~> 2.22)
-    google-protobuf (3.25.5)
-    google-protobuf (3.25.5-aarch64-linux)
-    google-protobuf (3.25.5-arm64-darwin)
-    google-protobuf (3.25.5-x86-linux)
-    google-protobuf (3.25.5-x86_64-darwin)
-    google-protobuf (3.25.5-x86_64-linux)
+    google-protobuf (3.25.7)
+    google-protobuf (3.25.7-aarch64-linux)
+    google-protobuf (3.25.7-arm64-darwin)
+    google-protobuf (3.25.7-x86-linux)
+    google-protobuf (3.25.7-x86_64-darwin)
+    google-protobuf (3.25.7-x86_64-linux)
     googleapis-common-protos-types (1.16.0)
       google-protobuf (>= 3.18, < 5.a)
     grpc (1.63.0)
@@ -76,7 +76,7 @@ GEM
     grpc-tools (1.63.0)
     i18n (1.14.1)
       concurrent-ruby (~> 1.0)
-    json (2.6.3)
+    json (2.11.3)
     language_server-protocol (3.17.0.3)
     logger (1.6.1)
     mini_portile2 (2.8.5)
@@ -91,7 +91,7 @@ GEM
       parser
       unparser
     racc (1.7.3)
-    rack (3.1.8)
+    rack (3.1.12)
     rainbow (3.1.1)
     re2 (2.10.0)
       mini_portile2 (~> 2.8.5)
@@ -213,12 +213,12 @@ CHECKSUMS
   drb (2.2.0) sha256=e9e4af1cded3306cfe37e064a0086e302d5f40df9cb4d161d059a6bb3a75d40f
   gitlab-secret_detection (0.1.1)
   gitlab-styles (11.0.0) sha256=0dd8ec066ce9955ac51d3616c6bfded30f75bb526f39ff392ece6f43d5b9406b
-  google-protobuf (3.25.5) sha256=4333fe2e9009131d8bec9b4ffcfae7b5a0a2d1bd18061e8aaaf0fd3d5c835639
-  google-protobuf (3.25.5-aarch64-linux) sha256=60d96b033a4eb0d0f107d8390208ee611abcfdf6cb876e7802c9c112fcf8f07e
-  google-protobuf (3.25.5-arm64-darwin) sha256=02be442a2fe498ce7eaba48d332c8f19b516126b1facd0710079f9da0bc781d2
-  google-protobuf (3.25.5-x86-linux) sha256=7bc46ce7838064c2d2eb8ea7afc9a9ec71f2c659f76941af2e383246443fd2fd
-  google-protobuf (3.25.5-x86_64-darwin) sha256=5792cb1c742ce54950e83c454ce6c9f4f73b05017643a88a67dda2556d96f429
-  google-protobuf (3.25.5-x86_64-linux) sha256=d5174f864440e724d2cc84ef183cd19625086db45351c9e81eeea48008db1c3d
+  google-protobuf (3.25.7) sha256=a860ead0c79a4598082ef2be638e23f61602524b3d48a001f48cf33d7f8cd9a9
+  google-protobuf (3.25.7-aarch64-linux) sha256=acc5d3c1d9a1a92be262702b506c7f7163daa5fb8eadefdffdd13dc3ac449d96
+  google-protobuf (3.25.7-arm64-darwin) sha256=d5b07a90ab2b4d185c81dd62e61b0e7a375f485256a0f8862e96b50031196c69
+  google-protobuf (3.25.7-x86-linux) sha256=7a2e142e9a064ddd25f2a61cf3c7e91e05969809300f44852978d8ce9d330923
+  google-protobuf (3.25.7-x86_64-darwin) sha256=9dd1a8fde13e2b2f399cd9df95bc72851e28a71a70211145f02ec32f0569cd1c
+  google-protobuf (3.25.7-x86_64-linux) sha256=f4bf387f7aa782377ca3ac6ef3ff612867dfe8d061fd31f756082038f37df727
   googleapis-common-protos-types (1.16.0) sha256=94655d1aeb9f3cb2da6b58affb131562851a8d89b69273fac84570f505b3d1f7
   grpc (1.63.0) sha256=5f4383c4ee2886e92c31b90422261b7527f26e3baa585d877e9804e715983686
   grpc (1.63.0-aarch64-linux) sha256=dc75c5fd570b819470781d9512105dddfdd11d984f38b8e60bb946f92d1f79ee
@@ -228,7 +228,7 @@ CHECKSUMS
   grpc (1.63.0-x86_64-linux) sha256=41a90a597f44959c8dbb94619db2b0c0939a768569a5dfad41fffa227eb1287d
   grpc-tools (1.63.0) sha256=133de88d6e8dbcbf846c22a5c693c1704092d9613c9ade6f749053e6a25bea40
   i18n (1.14.1) sha256=9d03698903547c060928e70a9bc8b6b87fda674453cda918fc7ab80235ae4a61
-  json (2.6.3) sha256=86aaea16adf346a2b22743d88f8dcceeb1038843989ab93cda44b5176c845459
+  json (2.11.3) sha256=9a10f658a2de67c0eb837eb795dd48132ce797c403e52b5ebef87dcdc7f9ccc1
   language_server-protocol (3.17.0.3) sha256=3d5c58c02f44a20d972957a9febe386d7e7468ab3900ce6bd2b563dd910c6b3f
   logger (1.6.1) sha256=3ad9587ed3940bf7897ea64a673971415523f4f7d6b22c5e3af5219705669653
   mini_portile2 (2.8.5) sha256=7a37db8ae758086c3c3ac3a59c036704d331e965d5e106635e4a42d6e66089ce
@@ -238,7 +238,7 @@ CHECKSUMS
   parser (3.2.2.4) sha256=edbe6751f85599c8152173ccadbd708f444b7214de2a1d4969441a68e06ac964
   proc_to_ast (0.1.0) sha256=92a73fa66e2250a83f8589f818b0751bcf227c68f85916202df7af85082f8691
   racc (1.7.3) sha256=b785ab8a30ec43bce073c51dbbe791fd27000f68d1c996c95da98bf685316905
-  rack (3.1.8) sha256=d3fbcbca43dc2b43c9c6d7dfbac01667ae58643c42cea10013d0da970218a1b1
+  rack (3.1.12) sha256=00d83055c89273eb13679ab562767b8826955aa6c4371d7d161deb975c50c540
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   re2 (2.10.0) sha256=2f4464964ee5df4773bfab110213b0459531869dbba6a6d2ee69ed3de03767bb
   re2 (2.10.0-aarch64-linux) sha256=fc6596e80ee1917e38e0fefb7a1a235f84d58a0ebcfdaf94f28aba81942433c2
