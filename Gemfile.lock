@@ -54,7 +54,7 @@ PATH
       minitest (~> 5.11.0)
       parallel (~> 1.19)
       pg (~> 1.5.6)
-      rack (~> 2.2.9)
+      rack (>= 2.2.9, < 3.3.0)
       rainbow (~> 3.0)
       rexml (~> 3.4.0)
       thor (~> 1.3)
@@ -98,7 +98,7 @@ PATH
   remote: gems/gitlab-safe_request_store
   specs:
     gitlab-safe_request_store (0.1.0)
-      rack (~> 2.2.8)
+      rack (>= 2.2.8, < 3.3.0)
       request_store
 
 PATH
@@ -375,7 +375,7 @@ GEM
     base32 (0.3.4)
     base64 (0.2.0)
     batch-loader (2.0.5)
-    bcrypt (3.1.20)
+    bcrypt (3.1.22)
     benchmark (0.2.0)
     benchmark-ips (2.14.0)
     benchmark-malloc (0.2.0)
@@ -610,7 +610,7 @@ GEM
     factory_bot_rails (6.4.4)
       factory_bot (~> 6.5)
       railties (>= 5.0.0)
-    faraday (2.12.2)
+    faraday (2.14.1)
       faraday-net_http (>= 2.0, < 3.5)
       json
       logger
@@ -620,8 +620,8 @@ GEM
       faraday (>= 0.8)
     faraday-multipart (1.1.0)
       multipart-post (~> 2.0)
-    faraday-net_http (3.1.0)
-      net-http
+    faraday-net_http (3.4.2)
+      net-http (~> 0.5)
     faraday-net_http_persistent (2.1.0)
       faraday (~> 2.5)
       net-http-persistent (~> 4.0)
@@ -1169,7 +1169,7 @@ GEM
     mini_histogram (0.3.1)
     mini_magick (4.12.0)
     mini_mime (1.1.2)
-    mini_portile2 (2.8.8)
+    mini_portile2 (2.8.9)
     minitest (5.11.3)
     mixlib-cli (2.1.8)
     mixlib-config (3.0.27)
@@ -1212,7 +1212,7 @@ GEM
     nio4r (2.7.0)
     nkf (0.2.0)
     no_proxy_fix (0.1.2)
-    nokogiri (1.18.3)
+    nokogiri (1.19.1)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
     notiffany (0.1.3)
@@ -1489,7 +1489,7 @@ GEM
     pyu-ruby-sasl (0.0.3.3)
     raabro (1.4.0)
     racc (1.8.1)
-    rack (2.2.11)
+    rack (2.2.22)
     rack-accept (0.4.5)
       rack (>= 0.4)
     rack-attack (6.7.0)
@@ -1922,7 +1922,7 @@ GEM
     unparser (0.6.7)
       diff-lcs (~> 1.3)
       parser (>= 3.2.0)
-    uri (0.13.2)
+    uri (0.13.3)
     valid_email (0.1.3)
       activemodel
       mail (>= 2.6.1)
@@ -2021,7 +2021,7 @@ DEPENDENCIES
   babosa (~> 2.0)
   base32 (~> 0.3.0)
   batch-loader (~> 2.0.5)
-  bcrypt (~> 3.1, >= 3.1.14)
+  bcrypt (~> 3.1)
   benchmark-ips (~> 2.14.0)
   benchmark-memory (~> 0.1)
   better_errors (~> 2.10.1)
@@ -2204,7 +2204,7 @@ DEPENDENCIES
   net-ntp
   net-protocol (~> 0.1.3)
   nkf (~> 0.2.0)
-  nokogiri (~> 1.18)
+  nokogiri (~> 1.19)
   oauth2 (~> 2.0)
   octokit (~> 9.0)
   ohai (~> 18.1)
@@ -2266,7 +2266,7 @@ DEPENDENCIES
   pry-rails (~> 0.3.9)
   pry-shell (~> 0.6.4)
   puma (= 6.5.0)
-  rack (~> 2.2.9)
+  rack (~> 2.2.22)
   rack-attack (~> 6.7.0)
   rack-cors (~> 2.0.1)
   rack-oauth2 (~> 2.2.1)
@@ -2347,7 +2347,7 @@ DEPENDENCIES
   undercover (~> 0.6.0)
   unicode-emoji (~> 4.0)
   unleash (~> 3.2.2)
-  uri (= 0.13.2)
+  uri (= 0.13.3)
   valid_email (~> 0.1)
   validates_hostname (~> 1.0.13)
   version_sorter (~> 2.3)
