@@ -54,7 +54,7 @@ PATH
       minitest (~> 5.11.0)
       parallel (~> 1.19)
       pg (~> 1.5.6)
-      rack (~> 2.2.9)
+      rack (>= 2.2.9, < 3.3.0)
       rainbow (~> 3.0)
       rexml (~> 3.4.0)
       thor (~> 1.3)
@@ -98,7 +98,7 @@ PATH
   remote: gems/gitlab-safe_request_store
   specs:
     gitlab-safe_request_store (0.1.0)
-      rack (~> 2.2.8)
+      rack (>= 2.2.8, < 3.3.0)
       request_store
 
 PATH
@@ -302,8 +302,8 @@ GEM
       i18n (>= 1.6, < 2)
       minitest (>= 5.1)
       tzinfo (~> 2.0)
-    addressable (2.8.7)
-      public_suffix (>= 2.0.2, < 7.0)
+    addressable (2.9.0)
+      public_suffix (>= 2.0.2, < 8.0)
     aes_key_wrap (1.1.0)
     akismet (3.0.0)
     aliyun-sdk (0.8.0)
@@ -489,7 +489,7 @@ GEM
       activerecord (>= 5.a)
       database_cleaner-core (~> 2.0.0)
     database_cleaner-core (2.0.1)
-    date (3.4.1)
+    date (3.5.1)
     deb_version (1.0.2)
     debug_inspector (1.1.0)
     deckar01-task_list (2.3.4)
@@ -645,7 +645,7 @@ GEM
     fiber-annotation (0.2.0)
     fiber-local (1.1.0)
       fiber-storage
-    fiber-storage (0.1.2)
+    fiber-storage (1.0.1)
     find_a_port (1.0.1)
     flipper (0.28.3)
       concurrent-ruby (< 2)
@@ -655,8 +655,8 @@ GEM
     flipper-active_support_cache_store (0.28.3)
       activesupport (>= 4.2, < 8)
       flipper (~> 0.28.3)
-    fog-aliyun (0.4.0)
-      addressable (~> 2.8.0)
+    fog-aliyun (0.4.1)
+      addressable (>= 2.8, < 2.10)
       aliyun-sdk (~> 0.8.0)
       fog-core
       fog-json
@@ -939,9 +939,10 @@ GEM
       faraday (~> 2.0)
       graphql-client
     graphlyte (1.0.0)
-    graphql (2.4.8)
+    graphql (2.4.18)
       base64
       fiber-storage
+      logger
     graphql-client (0.23.0)
       activesupport (>= 3.0)
       graphql (>= 1.13.0)
@@ -1194,7 +1195,7 @@ GEM
       uri
     net-http-persistent (4.0.5)
       connection_pool (~> 2.2)
-    net-imap (0.5.6)
+    net-imap (0.5.14)
       date
       net-protocol
     net-ldap (0.17.1)
@@ -1483,13 +1484,13 @@ GEM
       pry (>= 0.13.0)
       tty-markdown
       tty-prompt
-    public_suffix (6.0.1)
+    public_suffix (7.0.5)
     puma (6.5.0)
       nio4r (~> 2.0)
     pyu-ruby-sasl (0.0.3.3)
     raabro (1.4.0)
     racc (1.8.1)
-    rack (2.2.11)
+    rack (2.2.23)
     rack-accept (0.4.5)
       rack (>= 0.4)
     rack-attack (6.7.0)
@@ -1858,7 +1859,7 @@ GEM
     thread_safe (0.3.6)
     thrift (0.16.0)
     tilt (2.0.11)
-    timeout (0.4.3)
+    timeout (0.6.1)
     timfel-krb5-auth (0.8.3)
     tins (1.31.1)
       sync
@@ -1989,7 +1990,7 @@ GEM
     xpath (3.2.0)
       nokogiri (~> 1.8)
     yajl-ruby (1.4.3)
-    yard (0.9.37)
+    yard (0.9.42)
     zeitwerk (2.6.7)
 
 PLATFORMS
@@ -2001,7 +2002,7 @@ DEPENDENCIES
   acme-client (~> 2.0.19)
   activerecord-explain-analyze (~> 0.1)
   activerecord-gitlab!
-  addressable (~> 2.8)
+  addressable (~> 2.9)
   akismet (~> 3.0)
   apollo_upload_server (~> 2.1.6)
   app_store_connect
@@ -2151,7 +2152,7 @@ DEPENDENCIES
   grape_logging (~> 1.8, >= 1.8.4)
   graphlient (~> 0.8.0)
   graphlyte (~> 1.0.0)
-  graphql (~> 2.4.1)
+  graphql (~> 2.4.18)
   graphql-docs (~> 5.0.0)
   grpc (= 1.63.0)
   gssapi (~> 1.3.1)
@@ -2266,7 +2267,7 @@ DEPENDENCIES
   pry-rails (~> 0.3.9)
   pry-shell (~> 0.6.4)
   puma (= 6.5.0)
-  rack (~> 2.2.9)
+  rack (~> 2.2.23)
   rack-attack (~> 6.7.0)
   rack-cors (~> 2.0.1)
   rack-oauth2 (~> 2.2.1)
